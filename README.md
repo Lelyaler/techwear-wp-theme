@@ -8,15 +8,15 @@
 
 ## Архитектура и стек
 
-- **PHP 8.1+ (ООП, PSR-4, `declare(strict_types=1)`)** — модульная структура в `src/` с поддержкой Composer (`autoload`) и встроенным fallback-автолоадером.
-- **Custom Post Types & Taxonomies** (`CatalogRegistrar`) — `tw_product`, `tw_order`, `tw_category` (`SHELL`, `CORE`, `CARGO`) + метабокс характеристик с Nonce-проверкой.
-- **Кэширование Transients API** (`ProductRepository`) — кэширование каталога с автоматической инвалидацией при сохранении товара.
+- **PHP 8.1+ (ООП, PSR-4, `declare(strict_types=1)`)** - модульная структура в `src/` с поддержкой Composer (`autoload`) и встроенным fallback-автолоадером.
+- **Custom Post Types & Taxonomies** (`CatalogRegistrar`) - `tw_product`, `tw_order`, `tw_category` (`SHELL`, `CORE`, `CARGO`) + метабокс характеристик с Nonce-проверкой.
+- **Кэширование Transients API** (`ProductRepository`) - кэширование каталога с автоматической инвалидацией при сохранении товара.
 - **REST API (`techwear/v1`)** (`StoreRestController`):
-  - `GET /wp-json/techwear/v1/products` — фильтрация по категории, поиску и сортировке;
-  - `POST /wp-json/techwear/v1/orders` — оформление заказа с проверкой `X-WP-Nonce` и санитизацией.
-- **Gutenberg Block API v3** (`blocks/featured-drop`) — нативный серверный блок `techwear/featured-drop`.
-- **Автосидер демо-товаров** (`DemoSeeder`) — автоматически наполняет каталог при активации темы.
-- **Vanilla JS (ES6+)** (`assets/js/store.js`) — реактивная фильтрация через REST API и корзина/чекаут без тяжелых фреймворков.
+  - `GET /wp-json/techwear/v1/products` - фильтрация по категории, поиску и сортировке;
+  - `POST /wp-json/techwear/v1/orders` - оформление заказа с проверкой `X-WP-Nonce` и санитизацией.
+- **Gutenberg Block API v3** (`blocks/featured-drop`) - нативный серверный блок `techwear/featured-drop`.
+- **Автосидер демо-товаров** (`DemoSeeder`) - автоматически наполняет каталог при активации темы.
+- **Vanilla JS (ES6+)** (`assets/js/store.js`) - реактивная фильтрация через REST API и корзина/чекаут без тяжелых фреймворков.
 
 ## Установка и тестирование
 
