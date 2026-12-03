@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "techwear/featured-drop",
+  "version": "1.0.0",
+  "title": "Techwear Featured Drop",
+  "category": "widgets",
+  "icon": "shield",
+  "description": "Displays a highlighted modular Techwear gear drop from the CPT catalog.",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "SEASON DROP // 04"
+    },
+    "category": {
+      "type": "string",
+      "default": "SHELL"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "render": "file:./render.php"
+}

@@ -1,0 +1,116 @@
+:root {
+  --tw-bg: #060709;
+  --tw-card: #0d0f12;
+  --tw-panel: #11141a;
+  --tw-text: #f1f2f5;
+  --tw-muted: #87909c;
+  --tw-accent: #00e5ff;
+  --tw-pink: #ff2a85;
+  --tw-border: rgba(255, 255, 255, 0.12);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body.tw-body {
+  background: var(--tw-bg);
+  color: var(--tw-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+.tw-container { max-width: 1240px; margin: 0 auto; padding: 0 1.25rem; }
+
+.tw-header {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(6, 7, 9, 0.9); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--tw-border);
+}
+.tw-header__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px; gap: 1rem;
+}
+.tw-logo { display: flex; align-items: center; gap: 0.6rem; color: var(--tw-text); text-decoration: none; font-weight: 800; letter-spacing: 0.06em; }
+.tw-logo__mark { background: var(--tw-accent); color: #060709; padding: 0.2rem 0.5rem; font-size: 0.8rem; }
+.tw-nav { display: flex; gap: 1.5rem; }
+.tw-nav a { color: var(--tw-muted); text-decoration: none; font-weight: 600; text-transform: uppercase; font-size: 0.85rem; }
+.tw-nav a:hover { color: var(--tw-accent); }
+
+.tw-cart-btn, .tw-btn {
+  background: transparent; color: var(--tw-text);
+  border: 1px solid var(--tw-border); padding: 0.55rem 1rem;
+  cursor: pointer; font-weight: 700; text-transform: uppercase; font-size: 0.8rem;
+  letter-spacing: 0.05em; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.tw-cart-btn:hover, .tw-btn:hover { border-color: var(--tw-accent); color: var(--tw-accent); }
+.tw-btn--primary { background: var(--tw-accent); color: #060709; border-color: var(--tw-accent); }
+.tw-btn--primary:hover { background: #5ef0ff; color: #060709; }
+
+.tw-hero {
+  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items: center;
+  padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--tw-border);
+}
+.tw-hero__eyebrow { color: var(--tw-accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; }
+.tw-hero__title { font-size: clamp(1.8rem, 3.6vw, 2.9rem); line-height: 1.1; margin: 0.75rem 0 1rem; }
+.tw-hero__desc { color: var(--tw-muted); margin-bottom: 1.5rem; max-width: 58ch; }
+.tw-hero__media img { width: 100%; height: auto; border: 1px solid var(--tw-border); display: block; }
+
+.tw-catalog { padding: 2.5rem 0; }
+.tw-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
+.tw-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tw-filter-btn {
+  background: var(--tw-panel); color: var(--tw-muted); border: 1px solid var(--tw-border);
+  padding: 0.5rem 0.95rem; cursor: pointer; font-weight: 700; font-size: 0.8rem;
+}
+.tw-filter-btn.is-active, .tw-filter-btn:hover { border-color: var(--tw-accent); color: var(--tw-accent); }
+.tw-controls { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.tw-input, .tw-select, .tw-checkout-form input {
+  background: var(--tw-panel); color: var(--tw-text); border: 1px solid var(--tw-border);
+  padding: 0.55rem 0.85rem; font-size: 0.9rem;
+}
+
+.tw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.25rem; }
+.tw-card {
+  background: var(--tw-card); border: 1px solid var(--tw-border); padding: 1.1rem;
+  display: flex; flex-direction: column; gap: 0.7rem;
+}
+.tw-card__media { aspect-ratio: 16 / 10; overflow: hidden; background: #0a0c10; }
+.tw-card__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tw-card__meta { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.74rem; }
+.tw-card__badge { color: var(--tw-accent); font-weight: 700; text-transform: uppercase; }
+.tw-card__material { color: var(--tw-muted); }
+.tw-card__title { font-size: 1.05rem; }
+.tw-card__desc { color: var(--tw-muted); font-size: 0.88rem; }
+.tw-card__specs { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.tw-card__specs li { font-size: 0.74rem; border: 1px solid var(--tw-border); padding: 0.15rem 0.45rem; color: #c7ced8; }
+.tw-card__footer { margin-top: auto; display: flex; align-items: center; justify-content: space-between; padding-top: 0.65rem; border-top: 1px solid var(--tw-border); }
+.tw-card__price { font-size: 1.15rem; color: var(--tw-accent); }
+
+.tw-specs-banner {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+  padding: 1.5rem 0 3rem;
+}
+.tw-specs-banner__item { background: var(--tw-panel); border: 1px solid var(--tw-border); padding: 1rem; display: flex; flex-direction: column; gap: 0.25rem; }
+.tw-specs-banner__item span { color: var(--tw-muted); font-size: 0.85rem; }
+
+.tw-drawer {
+  position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72); z-index: 60;
+  display: none; justify-content: flex-end;
+}
+.tw-drawer.is-open { display: flex; }
+.tw-drawer__panel {
+  width: min(400px, 100%); background: var(--tw-panel); border-left: 1px solid var(--tw-border);
+  padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; height: 100%;
+}
+.tw-drawer__header { display: flex; justify-content: space-between; align-items: center; }
+.tw-drawer__close { background: none; border: none; color: var(--tw-text); font-size: 1.2rem; cursor: pointer; }
+.tw-drawer__items { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 0.75rem; }
+.tw-cart-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--tw-border); padding-bottom: 0.5rem; font-size: 0.9rem; }
+.tw-checkout-form { display: flex; flex-direction: column; gap: 0.65rem; margin-top: 0.75rem; }
+.tw-checkout-status { font-size: 0.84rem; color: var(--tw-accent); min-height: 1.2em; }
+
+.tw-footer { border-top: 1px solid var(--tw-border); padding: 1.5rem 0; color: var(--tw-muted); font-size: 0.82rem; }
+.tw-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
+
+@media (max-width: 820px) {
+  .tw-hero { grid-template-columns: 1fr; }
+  .tw-specs-banner { grid-template-columns: 1fr; }
+}
