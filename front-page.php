@@ -11,6 +11,10 @@ $bannerUrl  = get_template_directory_uri() . '/assets/images/techwear-banner.web
 ?>
 <main class="tw-main tw-container">
     <section class="tw-hero">
+        <div class="tw-hero__bg">
+            <img src="<?php echo esc_url($bannerUrl); ?>" alt="Techwear Modular System" width="1200" height="669" fetchpriority="high" />
+            <div class="tw-hero__overlay" aria-hidden="true"></div>
+        </div>
         <div class="tw-hero__content">
             <span class="tw-hero__eyebrow">MODULAR SYSTEM // WORDPRESS + PHP 8.2</span>
             <h1 class="tw-hero__title">TECHWEAR GEAR &amp; TACTICAL LOADOUT</h1>
@@ -19,9 +23,6 @@ $bannerUrl  = get_template_directory_uri() . '/assets/images/techwear-banner.web
                 фильтрация через REST API, безопасный чекаут с Nonce-валидацией и нативный блок Gutenberg Block API v3.
             </p>
             <a class="tw-btn tw-btn--primary" href="#catalog">Explore Catalog</a>
-        </div>
-        <div class="tw-hero__media">
-            <img src="<?php echo esc_url($bannerUrl); ?>" alt="Techwear Modular System" width="720" height="420" fetchpriority="high" />
         </div>
     </section>
 
